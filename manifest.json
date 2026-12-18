@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "OTT Subscription Calculator",
+  "version": "1.0.0",
+  "description": "Manage OTT subscriptions, track renewal dates, and understand your streaming spend.",
+  "minimum_chrome_version": "109",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "OTT Subscription Calculator",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

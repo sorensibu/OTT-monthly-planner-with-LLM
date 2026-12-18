@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OTT Subscription Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="popup.css">
+  <script src="i18n.js" defer></script>
+  <script src="shared.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body class="popup-body">
+  <main class="popup">
+    <header class="popup-header">
+      <a class="brand" href="#" aria-label="OTT Subscription Calculator">
+        <span class="brand-mark">O</span>
+        <span>Streamline<small data-i18n="brand.tagline">OTT expense tracker</small></span>
+      </a>
+      <button id="popupThemeToggle" class="icon-button" type="button" aria-label="Switch theme" title="Switch theme">◐</button>
+    </header>
+    <section class="popup-total">
+      <div class="popup-total-label"><span data-i18n="popup.monthlyLabel">MONTHLY SPEND</span> <span id="popupCurrency"></span></div>
+      <strong id="popupMonthly">₹0</strong>
+      <div class="popup-subline"><span id="popupAnnual"></span><span id="popupCount"></span></div>
+    </section>
+    <div id="popupBudget" class="popup-budget" hidden></div>
+    <section class="popup-renewals">
+      <div class="popup-section-heading"><h2 data-i18n="popup.nextRenewals">Next renewals</h2><span id="popupNextLabel"></span></div>
+      <div id="popupRenewalList"></div>
+    </section>
+    <footer class="popup-footer">
+      <button id="popupAddButton" class="button button-quiet" type="button">＋ <span data-i18n="popup.add">Add plan</span></button>
+      <button id="openDashboardButton" class="button button-primary" type="button"><span data-i18n="popup.open">Open dashboard</span> <span>↗</span></button>
+    </footer>
+    <p class="popup-privacy" data-i18n="popup.privacy">Private by design · Saved only on this device</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,29 @@
+body.popup-body { width: 360px; min-height: 430px; margin: 0; background: var(--page); }
+.popup { padding: 16px; }
+.popup-header { display: flex; align-items: center; justify-content: space-between; }
+.popup-header .brand { margin: 0; font-size: 13px; }
+.popup-header .brand-mark { width: 33px; height: 33px; border-radius: 10px; font-size: 18px; }
+.popup-header .brand small { font-size: 10px; }
+.popup-header .icon-button { width: 31px; height: 31px; }
+.popup-total { margin-top: 17px; padding: 17px; border-radius: 13px; background: linear-gradient(130deg, #6b5bf0, #8273ff); color: #fff; }
+.popup-total-label { display: flex; align-items: center; justify-content: space-between; color: #e6e3ff; font-size: 9px; font-weight: 700; letter-spacing: .8px; }
+.popup-total > strong { display: block; margin: 7px 0 10px; font: 800 29px "Segoe UI", sans-serif; letter-spacing: -.5px; }
+.popup-subline { display: flex; justify-content: space-between; padding-top: 9px; border-top: 1px solid #ffffff35; color: #f0eeff; font-size: 10px; }
+.popup-budget { margin-top: 10px; padding: 9px 11px; border: 1px solid #f0c4c7; border-radius: 8px; background: #fff4f4; color: #b83e4a; font-size: 10px; line-height: 1.4; }
+.popup-renewals { margin-top: 18px; }
+.popup-section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; }
+.popup-section-heading h2 { margin: 0; font: 700 13px "Segoe UI", sans-serif; }
+.popup-section-heading > span { color: var(--muted); font-size: 9px; }
+.popup-renewal { display: flex; align-items: center; gap: 9px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.popup-renewal:last-child { border-bottom: 0; }
+.popup-renewal .platform-logo { flex-basis: 31px; width: 31px; height: 31px; border-radius: 9px; font-size: 11px; }
+.popup-renewal-info { min-width: 0; flex: 1; }
+.popup-renewal-info strong, .popup-renewal-info small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.popup-renewal-info strong { font-size: 10px; }
+.popup-renewal-info small { margin-top: 3px; color: var(--muted); font-size: 9px; }
+.popup-renewal-cost { font-size: 10px; font-weight: 600; }
+.popup-empty { padding: 25px 10px; color: var(--muted); font-size: 10px; text-align: center; }
+.popup-footer { display: flex; gap: 8px; margin-top: 14px; }
+.popup-footer .button { flex: 1; height: 36px; font-size: 10px; }
+.popup-privacy { margin: 11px 0 0; color: #a0a0af; font-size: 8px; text-align: center; }
+body.dark .popup-budget { border-color: #58363a; background: #352629; color: #ff9ba4; }
